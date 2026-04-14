@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<title>Music Player</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <div class="player">
+    <h2>My Player 🎧</h2>
+
+    <audio id="audio" ></audio>
+<button onclick="togglePlay()" id="playBtn" class="controlBtn">►</button>
+<button onclick="previousSong()" class="controlBtn">❮❮</button>
+<button onclick="nextSong()" class="controlBtn">❯❯</button>
+<button id="shuffleBtn" class="controlBtn">⇄</button>
+
+<input type="range" id="progressBar" value="0" min="0" max="100">
+
+<img id="cover" width="200">
+<p id="songTitle"></p>
+
+<p id="songTitle"></p>
+<p id="timeDisplay">0:00 / 0:00</p>
+<ul id="playlist"></ul>
+<script src="script.js"></script>
+</div>
